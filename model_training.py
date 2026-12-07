@@ -77,9 +77,9 @@ def train_and_evaluate_model(model_name, model, X_train, X_test, y_train, y_test
             print(f"Warning: Could not generate ROC or PR curves: {e}")
     
     # Also keep the original feature importance plots for specific models
-    if model_name == "Naive Bayes":
+    if model_name in ("Naive Bayes", "Naive_Bayes"):
         plot_nb_features(model, vectorizer, sector_name, etf_ticker)
-    elif model_name == "Linear Discriminant Analysis":
+    elif model_name in ("LDA", "Linear Discriminant Analysis"):
         plot_lda_features(model, vectorizer, sector_name)
     elif model_name == "SVM":
         plot_svm_features(model, vectorizer, sector_name, etf_ticker)
@@ -240,9 +240,9 @@ def create_model(model_type):
     """Create a model instance based on the specified type"""
     if model_type == 'LDA':
         return LinearDiscriminantAnalysis()
-    elif model_type == 'Naive Bayes':
+    elif model_type in ('Naive Bayes', 'Naive_Bayes'):
         return MultinomialNB()
-    elif model_type == 'ANN':
+    elif model_type in ('ANN', 'Neural_Network', 'Neural Network'):
         return MLPClassifier(hidden_layer_sizes=(64, 32), activation='relu', solver='adam', max_iter=300, random_state=42)
     elif model_type == 'SVM':
         return SVC(kernel='linear', C=1.0, class_weight='balanced', probability=True, random_state=42)

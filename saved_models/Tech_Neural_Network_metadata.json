@@ -1,8 +1,8 @@
 {
-    "model_name": "Neural Network",
+    "model_name": "Neural_Network",
     "sector_name": "Tech",
-    "accuracy": 0.525,
-    "timestamp": "2025-04-20T11:04:04.926261",
-    "model_path": "saved_models/Tech_Neural_Network.joblib",
-    "vectorizer_path": "saved_models/Tech_Neural_Network_vectorizer.joblib"
+    "accuracy": 0.5853658536585366,
+    "timestamp": "2026-12-08T01:44:20.038593",
+    "model_path": "saved_models\\Tech_Neural_Network.joblib",
+    "vectorizer_path": "saved_models\\Tech_Neural_Network_vectorizer.joblib"
 }

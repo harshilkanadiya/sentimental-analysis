@@ -1,8 +1,8 @@
 {
     "model_name": "SVM",
     "sector_name": "Agriculture",
-    "accuracy": 0.4444444444444444,
-    "timestamp": "2025-10-30T18:24:57.347728",
+    "accuracy": 0.2727272727272727,
+    "timestamp": "2026-12-08T01:43:48.508952",
     "model_path": "saved_models\\Agriculture_SVM.joblib",
     "vectorizer_path": "saved_models\\Agriculture_SVM_vectorizer.joblib"
 }

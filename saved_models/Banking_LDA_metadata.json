@@ -1,8 +1,8 @@
 {
     "model_name": "LDA",
     "sector_name": "Banking",
-    "accuracy": 0.42105263157894735,
-    "timestamp": "2025-10-30T18:25:17.542300",
+    "accuracy": 0.46153846153846156,
+    "timestamp": "2026-12-08T01:44:06.867537",
     "model_path": "saved_models\\Banking_LDA.joblib",
     "vectorizer_path": "saved_models\\Banking_LDA_vectorizer.joblib"
 }

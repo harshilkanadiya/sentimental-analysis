@@ -1,8 +1,8 @@
 {
-    "model_name": "Neural Network",
+    "model_name": "Neural_Network",
     "sector_name": "Arms_Defense",
-    "accuracy": 1.0,
-    "timestamp": "2025-04-20T11:04:06.185530",
-    "model_path": "saved_models/Arms_Defense_Neural_Network.joblib",
-    "vectorizer_path": "saved_models/Arms_Defense_Neural_Network_vectorizer.joblib"
+    "accuracy": 0.3333333333333333,
+    "timestamp": "2026-12-08T01:44:25.995175",
+    "model_path": "saved_models\\Arms_Defense_Neural_Network.joblib",
+    "vectorizer_path": "saved_models\\Arms_Defense_Neural_Network_vectorizer.joblib"
 }
